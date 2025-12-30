@@ -7,7 +7,7 @@ import React, { useState } from 'react';
       const navItems = [
         { label: 'Accueil', href: '#hero' },
         { label: 'Réalisations', href: '#projects' },
-        { label: 'Avis', href: '#testimonials' },
+        // { label: 'Avis', href: '#testimonials' },
         { label: 'Pricing', href: '#pricing' },
         // { label: 'Contact', href: '#contact' }
       ];

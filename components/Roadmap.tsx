@@ -9,12 +9,6 @@ import React from 'react';
           duration: "Jour 1",
           completed: true
         },
-        // {
-        //   title: "Design & Prototypage",
-        //   description: "Création des maquettes, design system et prototypes interactifs",
-        //   duration: "4 jours",
-        //   completed: true
-        // },
         {
           title: "Développement",
           description: "Développement avec les dernières technologies",
@@ -33,6 +27,12 @@ import React from 'react';
           duration: "7 jours",
           completed: false
         }
+          // {
+        //   title: "Design & Prototypage",
+        //   description: "Création des maquettes, design system et prototypes interactifs",
+        //   duration: "4 jours",
+        //   completed: true
+        // },
       ];
 
       return (
@@ -53,7 +53,7 @@ import React from 'react';
               <div className="absolute left-8 md:left-1/2 top-0 bottom-0 w-0.5 bg-gradient-to-b from-blue-500 via-blue-400 to-zinc
               -600 transform md:-translate-x-0.5"></div>
 
-              <div className="space-y-0">
+              <div className="space-y-10">
                 {steps.map((step, index) => (
                   <div
                     key={index}

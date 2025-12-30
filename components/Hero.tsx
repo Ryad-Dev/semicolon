@@ -34,7 +34,7 @@ const Hero = () => {
         </h1> */}
           <div className="absolute inset-0 border-none">
             <iframe
-              src="https://r4twyy9o1le.typeform.com/to/TEIQ0127"
+              src="https://r4twyy9o1le.typeform.com/to/faes3EvU"
               className="w-full h-full border-none !border-0 rounded-xl"
               frameBorder="0"
               scrolling="no"

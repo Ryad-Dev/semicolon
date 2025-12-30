@@ -20,7 +20,7 @@ import React from 'react';
                   Nous créons des sites web exceptionnels pour les startups ambitieuses. 
                   Transformez votre vision en réalité digitale avec notre expertise.
                 </p>
-                <div className="flex space-x-4">
+                {/* <div className="flex space-x-4">
                   <a
                     href="https://github.com"
                     target="_blank"
@@ -55,7 +55,7 @@ import React from 'react';
                   >
                     <Mail className="w-5 h-5 text-zinc-300 hover:text-white" />
                   </a>
-                </div>
+                </div> */}
               </div>
 
               {/* Navigation */}
@@ -78,14 +78,14 @@ import React from 'react';
                       Réalisations
                     </button>
                   </li>
-                  <li>
+                  {/* <li>
                     <button
                       onClick={() => scrollToSection('#testimonials')}
                       className="text-zinc-300 hover:text-blue-400 transition-colors"
                     >
                       Avis
                     </button>
-                  </li>
+                  </li> */}
                   <li>
                     <button
                       onClick={() => scrollToSection('#pricing')}
@@ -94,14 +94,14 @@ import React from 'react';
                       Pricing
                     </button>
                   </li>
-                  <li>
+                  {/* <li>
                     <button
                       onClick={() => scrollToSection('#contact')}
                       className="text-zinc-300 hover:text-blue-400 transition-colors"
                     >
                       Contact
                     </button>
-                  </li>
+                  </li> */}
                 </ul>
               </div>
 
@@ -130,7 +130,7 @@ import React from 'react';
 
             <div className="border-t border-zinc-800 mt-8 pt-8 text-center">
               <p className="text-zinc-400">
-                © 2025 StartupWeb. Tous droits réservés.
+                © 2026 Semicolon. Tous droits réservés.
               </p>
             </div>
           </div>
