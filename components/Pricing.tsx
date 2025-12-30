@@ -6,7 +6,7 @@ import { Button } from './ui/button';
       const plans = [
         {
           name: "Starter",
-          price: "2 500€",
+          price: "1 500€",
           description: "Parfait pour les startups en phase de lancement",
           features: [
             "Site vitrine responsive",
@@ -14,21 +14,20 @@ import { Button } from './ui/button';
             "Design moderne",
             "Optimisation SEO de base",
             "Formulaire de contact",
-            "Support 30 jours"
+            "Support 30 jours post lancement"
           ],
           popular: false
         },
         {
           name: "Professional",
-          price: "5 500€",
+          price: "4 000€",
           description: "Idéal pour les startups en croissance",
           features: [
             "Application web complète",
             "Pages illimitées",
-            "Design sur mesure",
+            "Design sur personnalisé",
             "SEO avancé",
             "Intégrations API",
-            "Dashboard admin",
             "Support 90 jours",
             "Formation équipe"
           ],

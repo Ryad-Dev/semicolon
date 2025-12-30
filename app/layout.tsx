@@ -6,7 +6,7 @@ import React from 'react'
 const inter = Inter({ subsets: ['latin'] });
 
 export const metadata = {
-  title: 'PdfQuiz | Générateur de Quiz PDF avec IA',
+  title: 'Semicolon.',
 }
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
