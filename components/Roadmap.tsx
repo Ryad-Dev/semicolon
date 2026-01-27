@@ -84,9 +84,9 @@ import React from 'react';
                         </div>
                         <p className="text-zinc
                         -300 leading-relaxed">{step.description}</p>
-                        <span className="text-xs text-blue-400 bg-blue-500/20 px-3 py-1 rounded-full">
+                        {/* <span className="text-xs text-blue-400 bg-blue-500/20 px-3 py-1 rounded-full">
                             {step.duration}
-                          </span>
+                          </span> */}
                       </div>
                     </div>
 

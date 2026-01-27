@@ -17,7 +17,7 @@ export default function Home() {
     <Header></Header>
      <Hero></Hero>
      <Roadmap></Roadmap>
-     <Projects></Projects>
+     {/* <Projects></Projects> */}
      {/* <Testimonials></Testimonials> */}
      <Pricing></Pricing>
      <Footer></Footer>

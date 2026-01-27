@@ -4,13 +4,13 @@ import React, { useState } from 'react';
     const Header = () => {
       const [isMenuOpen, setIsMenuOpen] = useState(false);
 
-      const navItems = [
-        { label: 'Accueil', href: '#hero' },
-        { label: 'Réalisations', href: '#projects' },
-        // { label: 'Avis', href: '#testimonials' },
-        { label: 'Pricing', href: '#pricing' },
-        // { label: 'Contact', href: '#contact' }
-      ];
+      // const navItems = [
+      //   { label: 'Accueil', href: '#hero' },
+      //   { label: 'Réalisations', href: '#projects' },
+      //   // { label: 'Avis', href: '#testimonials' },
+      //   { label: 'Pricing', href: '#pricing' },
+      //   // { label: 'Contact', href: '#contact' }
+      // ];
 
       const scrollToSection = (href: string) => {
         const element = document.querySelector(href);
@@ -30,7 +30,7 @@ import React, { useState } from 'react';
               
               <div className="hidden md:block">
                 <div className="ml-10 flex items-baseline space-x-8">
-                  {navItems.map((item) => (
+                  {/* {navItems.map((item) => (
                     <button
                       key={item.href}
                       onClick={() => scrollToSection(item.href)}
@@ -38,7 +38,7 @@ import React, { useState } from 'react';
                     >
                       {item.label}
                     </button>
-                  ))}
+                  ))} */}
                 </div>
               </div>
 
@@ -56,7 +56,7 @@ import React, { useState } from 'react';
             {isMenuOpen && (
               <div className="md:hidden">
                 <div className="px-2 pt-2 pb-3 space-y-1 bg-zinc-900/95 backdrop-blur-md">
-                  {navItems.map((item) => (
+                  {/* {navItems.map((item) => (
                     <button
                       key={item.href}
                       onClick={() => scrollToSection(item.href)}
@@ -64,7 +64,7 @@ import React, { useState } from 'react';
                     >
                       {item.label}
                     </button>
-                  ))}
+                  ))} */}
                 </div>
               </div>
             )}
