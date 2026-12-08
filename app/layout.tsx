@@ -1,4 +1,5 @@
-
+import type { Metadata } from "next";
+import "./globals.css";
 import { Geist } from "next/font/google";
 import Header from "../components/Header";
 import Footer from "../components/Footer";
@@ -9,7 +10,7 @@ const geist = Geist({
   variable: "--font-geist",
 });
 
-export const metadata = {
+export const metadata: Metadata = {
   title: "Semicolon. — Studio digital",
   description:
     "Studio digital pour startups. Sites, produits et plateformes avec une direction artistique forte.",

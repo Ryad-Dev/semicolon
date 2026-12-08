@@ -9,6 +9,7 @@ const ITEMS = [
   "Design systems",
   "Performance",
   "Lancement",
+  "Landing pages",
 ];
 
 export default function HomeMarquee() {

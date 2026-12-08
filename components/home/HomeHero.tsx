@@ -9,7 +9,7 @@ import { useReducedMotion } from "../../hooks/useReducedMotion";
 gsap.registerPlugin(ScrollTrigger);
 
 const LINE_A = ["On", "construit", "votre", "image"];
-const LINE_B = ["sur", "internet" ];
+const LINE_B = ["sur ", "internet" ];
 
 export default function HomeHero() {
   const root = useRef<HTMLElement>(null);
@@ -94,7 +94,7 @@ export default function HomeHero() {
           
           <span className="block overflow-hidden text-blue">
             {LINE_B.map((word) => (
-              <span key={word} className="hero-word  inline-block">
+              <span key={word} className="hero-word mr-[0.18em] inline-block">
                 {word}
               </span>
             ))}
