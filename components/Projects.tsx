@@ -63,7 +63,7 @@ const Projects = () => {
               <div
                 key={index}
 
-                className="bg-zinc-900/50 backdrop-blur-sm rounded-xl overflow-hidden border border-zinc-800 hover:border-blue-500/50 transition-all duration-300 group"
+                className="bg-zinc-900/50 backdrop-blur-sm rounded-xl overflow-hidden border border-zinc-800 hover:border-blue/50 transition-all duration-300 group"
               >
                 <div className="relative overflow-hidden">
                   {/* <img
@@ -92,7 +92,7 @@ const Projects = () => {
                     {project.tags.map((tag, tagIndex) => (
                       <span
                         key={tagIndex}
-                        className="px-3 py-1 bg-blue-500/20 text-blue-400 text-sm rounded-full"
+                        className="px-3 py-1 bg-blue/20 text-blue text-sm rounded-full"
                       >
                         {tag}
                       </span>

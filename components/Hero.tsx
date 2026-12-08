@@ -20,18 +20,14 @@ const Hero = () => {
           />
         </div> */}
         {/* <div className="flex justify-center mb-8">
-          <div className="p-4 bg-blue-500/20 rounded-full backdrop-blur-sm">
-            <Rocket className="w-12 h-12 text-blue-400" />
+          <div className="p-4 bg-blue/20 rounded-full backdrop-blur-sm">
+            <Rocket className="w-12 h-12 text-blue" />
           </div>
         </div> */}
 
        
 
         <div className="w-full h-[300px] md:h-[300px] max-w-7xl mx-auto overflow-hidden rounded-xl border-0">
-          {/* <h1 className="text-2xl md:text-5xl lg:text-5xl font-bold text-white mb-6 leading-tight">
-          Créons le site web
-          <span className="text-blue-400 block">de startup</span>
-        </h1> */}
           <div className="absolute inset-0 border-none">
             <iframe
               src="https://r4twyy9o1le.typeform.com/to/faes3EvU"
@@ -59,7 +55,7 @@ const Hero = () => {
         <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
           <button
             // onClick={scrollToContact}
-            className="bg-blue-500 hover:bg-blue-600 text-white px-8 py-4 rounded-lg font-semibold text-lg transition-all duration-200 flex items-center gap-2 group"
+            className="bg-blue hover:opacity-90 text-white px-8 py-4 rounded-lg font-semibold text-lg transition-all duration-200 flex items-center gap-2 group"
           >
             Démarrer votre projet
             <ArrowRight className="w-5 h-5 group-hover:translate-x-1 transition-transform" />
@@ -67,7 +63,7 @@ const Hero = () => {
 
           <button
             onClick={() => document.querySelector('#projects')?.scrollIntoView({ behavior: 'smooth' })}
-            className="border border-zinc-600 hover:border-blue-400 text-white px-8 py-4 rounded-lg font-semibold text-lg transition-all duration-200 backdrop-blur-sm"
+            className="border border-zinc-600 hover:border-blue text-white px-8 py-4 rounded-lg font-semibold text-lg transition-all duration-200 backdrop-blur-sm"
           >
             Voir nos réalisations
           </button>

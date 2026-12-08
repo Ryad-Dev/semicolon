@@ -1,141 +1,56 @@
-import React from 'react';
-    import { Github, Linkedin, Twitter, Mail } from 'lucide-react';
+"use client";
 
-    const Footer = () => {
-      const scrollToSection = (href: string) => {
-        const element = document.querySelector(href);
-        if (element) {
-          element.scrollIntoView({ behavior: 'smooth' });
-        }
-      };
+import Link from "next/link";
+import { NAV_LINKS } from "../lib/content";
 
-      return (
-        <footer className="bg-zinc-900 border-t border-zinc-800">
-          <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
-            <div className="grid grid-cols-1 md:grid-cols-4 gap-8">
-              {/* Brand */}
-              <div className="col-span-1 md:col-span-2">
-                <h3 className="text-2xl font-bold text-white mb-4">Semicolon.</h3>
-                <p className="text-zinc-300 mb-6 max-w-md">
-                  Nous créons des sites web exceptionnels pour les startups ambitieuses. 
-                  Transformez votre vision en réalité digitale avec notre expertise.
-                </p>
-                {/* <div className="flex space-x-4">
-                  <a
-                    href="https://github.com"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="p-2 bg-zinc-800 hover:bg-blue-500 rounded-lg transition-colors"
-                    aria-label="GitHub"
-                  >
-                    <Github className="w-5 h-5 text-zinc-300 hover:text-white" />
-                  </a>
-                  <a
-                    href="https://linkedin.com"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="p-2 bg-zinc-800 hover:bg-blue-500 rounded-lg transition-colors"
-                    aria-label="LinkedIn"
-                  >
-                    <Linkedin className="w-5 h-5 text-zinc-300 hover:text-white" />
-                  </a>
-                  <a
-                    href="https://twitter.com"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="p-2 bg-zinc-800 hover:bg-blue-500 rounded-lg transition-colors"
-                    aria-label="Twitter"
-                  >
-                    <Twitter className="w-5 h-5 text-zinc-300 hover:text-white" />
-                  </a>
-                  <a
-                    href="mailto:contact@startupweb.fr"
-                    className="p-2 bg-zinc-800 hover:bg-blue-500 rounded-lg transition-colors"
-                    aria-label="Email"
-                  >
-                    <Mail className="w-5 h-5 text-zinc-300 hover:text-white" />
-                  </a>
-                </div> */}
-              </div>
-
-              {/* Navigation */}
-              <div>
-                <h4 className="text-white font-semibold mb-4">Navigation</h4>
-                <ul className="space-y-2">
-                  <li>
-                    <button
-                      onClick={() => scrollToSection('#hero')}
-                      className="text-zinc-300 hover:text-blue-400 transition-colors"
-                    >
-                      Accueil
-                    </button>
-                  </li>
-                  <li>
-                    <button
-                      onClick={() => scrollToSection('#projects')}
-                      className="text-zinc-300 hover:text-blue-400 transition-colors"
-                    >
-                      Réalisations
-                    </button>
-                  </li>
-                  {/* <li>
-                    <button
-                      onClick={() => scrollToSection('#testimonials')}
-                      className="text-zinc-300 hover:text-blue-400 transition-colors"
-                    >
-                      Avis
-                    </button>
-                  </li> */}
-                  <li>
-                    <button
-                      onClick={() => scrollToSection('#pricing')}
-                      className="text-zinc-300 hover:text-blue-400 transition-colors"
-                    >
-                      Pricing
-                    </button>
-                  </li>
-                  {/* <li>
-                    <button
-                      onClick={() => scrollToSection('#contact')}
-                      className="text-zinc-300 hover:text-blue-400 transition-colors"
-                    >
-                      Contact
-                    </button>
-                  </li> */}
-                </ul>
-              </div>
-
-              {/* Legal */}
-              <div>
-                <h4 className="text-white font-semibold mb-4">Légal</h4>
-                <ul className="space-y-2">
-                  <li>
-                    <a href="#" className="text-zinc-300 hover:text-blue-400 transition-colors">
-                      Sécurité & Confidentialité
-                    </a>
-                  </li>
-                  <li>
-                    <a href="#" className="text-zinc-300 hover:text-blue-400 transition-colors">
-                      Conditions d'utilisation
-                    </a>
-                  </li>
-                  <li>
-                    <a href="#" className="text-zinc-300 hover:text-blue-400 transition-colors">
-                      Mentions légales
-                    </a>
-                  </li>
-                </ul>
-              </div>
-            </div>
-
-            <div className="border-t border-zinc-800 mt-8 pt-8 text-center">
-              <p className="text-zinc-400">
-                © 2026 Semicolon. Tous droits réservés.
-              </p>
-            </div>
-          </div>
-        </footer>
-      );
-    };
-
-    export default Footer;
+export default function Footer() {
+  return (
+    <footer className="relative overflow-hidden border-t border-ink/10 bg-ink text-cream">
+      <div className="pointer-events-none absolute -right-24 -top-24 font-display text-[28vw] leading-none text-cream/[0.04]">
+        ;
+      </div>
+      <div className="mx-auto grid max-w-[1600px] gap-12 px-4 py-16 sm:px-8 md:grid-cols-12 md:py-24">
+        <div className="md:col-span-6">
+          <p className="font-display text-4xl md:text-6xl">
+            Semicolon<span className="text-blue">.</span>
+          </p>
+          <p className="mt-6 max-w-md text-cream/70">
+            Studio digital pour startups ambitieuses. On transforme une pause
+            stratégique en produit en ligne.
+          </p>
+        </div>
+        <div className="md:col-span-3">
+          <p className="mb-4 text-xs uppercase tracking-[0.2em] text-cream/40">
+            Navigation
+          </p>
+          <ul className="space-y-2">
+            {NAV_LINKS.map((item) => (
+              <li key={item.href}>
+                <Link
+                  href={item.href}
+                  className="text-cream/80 transition-colors hover:text-blue"
+                >
+                  {item.label}
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </div>
+        <div className="md:col-span-3">
+          <p className="mb-4 text-xs uppercase tracking-[0.2em] text-cream/40">
+            Légal
+          </p>
+          <ul className="space-y-2 text-cream/80">
+            <li>Sécurité & confidentialité</li>
+            <li>Conditions d&apos;utilisation</li>
+            <li>Mentions légales</li>
+          </ul>
+        </div>
+      </div>
+      <div className="mx-auto flex max-w-[1600px] items-center justify-between border-t border-cream/10 px-4 py-6 text-sm text-cream/40 sm:px-8">
+        <span>© 2026 Semicolon.</span>
+        <span>Paris — Remote</span>
+      </div>
+    </footer>
+  );
+}

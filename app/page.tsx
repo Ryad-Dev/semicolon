@@ -1,26 +1,19 @@
-
 "use client";
 
-import { useState } from "react";
-import Hero from "../components/Hero";
-import Header from "../components/Header";
-import Footer from "../components/Footer";
-import Pricing from "../components/Pricing";
-import Projects from "../components/Projects";
-import Roadmap from "../components/Roadmap";
-import Testimonials from "../components/Testimonials";
+import HomeHero from "../components/home/HomeHero";
+import HomeMarquee from "../components/home/HomeMarquee";
+import HomeIntro from "../components/home/HomeIntro";
+import HomeTestimonials from "../components/home/HomeTestimonials";
+import HomeCta from "../components/home/HomeCta";
 
 export default function Home() {
-
   return (
-    <div className="min-h-screen w-full flex flex-col items-center justify-center p-6 bg-zinc-900">
-    <Header></Header>
-     <Hero></Hero>
-     <Roadmap></Roadmap>
-     {/* <Projects></Projects> */}
-     {/* <Testimonials></Testimonials> */}
-     <Pricing></Pricing>
-     <Footer></Footer>
-    </div>
+    <>
+      <HomeHero />
+      <HomeMarquee />
+      <HomeIntro />
+      {/* <HomeTestimonials /> */}
+      <HomeCta />
+    </>
   );
 }

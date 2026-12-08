@@ -1,18 +1,29 @@
-import './globals.css'
-import { Inter } from 'next/font/google';
-import React from 'react'
+import "./globals.css";
+import { Geist } from "next/font/google";
+import Header from "../components/Header";
+import Footer from "../components/Footer";
+import SmoothScroll from "../components/providers/SmoothScroll";
 
-
-const inter = Inter({ subsets: ['latin'] });
+const geist = Geist({
+  subsets: ["latin"],
+  variable: "--font-geist",
+});
 
 export const metadata = {
-  title: 'Semicolon.',
-}
+  title: "Semicolon. — Studio digital",
+  description:
+    "Studio digital pour startups. Sites, produits et plateformes avec une direction artistique forte.",
+};
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="fr">
-      <body className={inter.className}>{children}</body>
+      <body className={`${geist.variable} font-sans antialiased`}>
+        <SmoothScroll />
+        <Header />
+        <main>{children}</main>
+        <Footer />
+      </body>
     </html>
-  )
+  );
 }

@@ -53,10 +53,10 @@ import React from 'react';
               {testimonials.map((testimonial, index) => (
                 <div
                   key={index}
-                  className="bg-zinc-900/50 backdrop-blur-sm rounded-xl p-6 border border-zinc-800 hover:border-blue-500/50 transition-all duration-300"
+                  className="bg-zinc-900/50 backdrop-blur-sm rounded-xl p-6 border border-zinc-800 hover:border-blue/50 transition-all duration-300"
                 >
                   <div className="flex items-start gap-4 mb-4">
-                    <Quote className="w-8 h-8 text-blue-400 flex-shrink-0 mt-1" />
+                    <Quote className="w-8 h-8 text-blue flex-shrink-0 mt-1" />
                     <p className="text-zinc-300 text-base leading-relaxed italic">
                       "{testimonial.content}"
                     </p>

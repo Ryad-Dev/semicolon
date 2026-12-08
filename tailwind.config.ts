@@ -9,7 +9,15 @@ export default {
   ],
   theme: {
     extend: {
+      fontFamily: {
+        sans: ["var(--font-geist)", "ui-sans-serif", "system-ui"],
+        display: ["var(--font-geist)", "ui-sans-serif", "system-ui"],
+      },
       colors: {
+        ink: 'hsl(var(--ink))',
+        cream: 'hsl(var(--cream))',
+        paper: 'hsl(var(--paper))',
+        blue: 'hsl(var(--blue))',
         background: 'hsl(var(--background))',
         foreground: 'hsl(var(--foreground))',
         card: {

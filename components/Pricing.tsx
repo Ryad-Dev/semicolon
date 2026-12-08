@@ -76,13 +76,13 @@ import { Button } from './ui/button';
                   key={index}
                   className={`relative bg-zinc-800/50 backdrop-blur-sm rounded-xl p-8 border transition-all duration-300 ${
                     plan.popular
-                      ? 'border-blue-500 scale-105 shadow-2xl shadow-blue-500/20'
-                      : 'border-zinc-700 hover:border-blue-500/50'
+                      ? 'border-blue scale-105 shadow-2xl shadow-blue/20'
+                      : 'border-zinc-700 hover:border-blue/50'
                   }`}
                 >
                   {plan.popular && (
                     <div className="absolute -top-4 left-1/2 transform -translate-x-1/2">
-                      <div className="bg-blue-500 text-white px-4 py-2 rounded-full text-sm font-semibold flex items-center gap-2">
+                      <div className="bg-blue text-white px-4 py-2 rounded-full text-sm font-semibold flex items-center gap-2">
                         <Star className="w-4 h-4 fill-current" />
                         Populaire
                       </div>
@@ -91,19 +91,19 @@ import { Button } from './ui/button';
 
                   <div className="text-center mb-8">
                     <h3 className="text-2xl font-bold text-white mb-2">{plan.name}</h3>
-                    <div className="text-4xl font-bold text-blue-400 mb-2">{plan.price}</div>
+                    <div className="text-4xl font-bold text-blue mb-2">{plan.price}</div>
                     <p className="text-zinc-300">{plan.description}</p>
                   </div>
 
                   <ul className="space-y-4 mb-8">
                     {plan.features.map((feature, featureIndex) => (
                       <li key={featureIndex} className="flex items-center gap-3">
-                        <Check className="w-5 h-5 text-blue-400 flex-shrink-0" />
+                        <Check className="w-5 h-5 text-blue flex-shrink-0" />
                         <span className="text-zinc-300">{feature}</span>
                       </li>
                     ))}
                   </ul>
-                   <Button onClick={scrollToHero} className="w-full py-3 px-6 rounded-lg font-semibold transition-all duration-200 bg-blue-500 hover:bg-blue-600 text-white">
+                   <Button onClick={scrollToHero} className="w-full py-3 px-6 rounded-lg font-semibold transition-all duration-200 bg-blue hover:opacity-90 text-white">
                      {plan.price === "Sur devis" ? "Nous contacter" : "Choisir ce plan"}
                     
                     </Button>
@@ -111,8 +111,8 @@ import { Button } from './ui/button';
                     onClick={scrollToContact}
                     className={`w-full py-3 px-6 rounded-lg font-semibold transition-all duration-200 ${
                       plan.popular
-                        ? 'bg-blue-500 hover:bg-blue-600 text-white'
-                        : 'border border-zinc-600 hover:border-blue-400 text-white hover:bg-blue-500/10'
+                        ? 'bg-blue hover:opacity-90 text-white'
+                        : 'border border-zinc-600 hover:border-blue text-white hover:bg-blue/10'
                     }`}
                   >
                     {plan.price === "Sur devis" ? "Nous contacter" : "Choisir ce plan"}
