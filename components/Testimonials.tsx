@@ -4,18 +4,18 @@ import React from 'react';
     const Testimonials = () => {
       const testimonials = [
         {
-          name: "Marie Dubois",
-          role: "CEO, TechFlow",
-          company: "TechFlow SaaS",
-          content: "L'équipe StartupWeb a dépassé toutes nos attentes. Notre plateforme SaaS est maintenant utilisée par plus de 10 000 utilisateurs actifs.",
+          name: "quenummaryange@gmail.com",
+          role: "",
+          company: "",
+          content: "Simple, efficace, facile à prendre en main",
           rating: 5,
           avatar: "https://placehold.co/150x400"
         },
         {
-          name: "Thomas Martin",
-          role: "Fondateur",
-          company: "EcoStart",
-          content: "Grâce à leur expertise technique et leur compréhension de nos enjeux, nous avons lancé notre marketplace en temps record.",
+          name: "jeanaristote79@gmail.com",
+          role: "",
+          company: "",
+          content: "Très fluide. Elle a été conçue de manière à faciliter à son utilisateur la compréhension du budget et de combien il lui reste.",
           rating: 5,
           avatar: "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?ixlib=rb-4.0.3&auto=format&fit=crop&w=150&q=80"
         },

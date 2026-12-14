@@ -71,8 +71,7 @@ export default function HomeTestimonials() {
             </h2>
           </div>
           <p className="max-w-sm text-ink/60">
-            Quatre collaborations. Quatre produits en production. La preuve
-            reste sur l&apos;accueil.
+           Nos clients et utilisateurs temoignent de leur satisfaction.
           </p>
         </div>
 

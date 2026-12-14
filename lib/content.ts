@@ -96,39 +96,25 @@ export const PROJECTS = [
     description:
       "Service de création de miniatures YouTube professionnelles pour les créateurs.",
     image: "/360miniamaker.png",
-    url: undefined,
+    url:'https://360-miniamaker.vercel.app/',
     tags: ["Création", "YouTube", "Design"],
   },
 ] as const;
 
 export const TESTIMONIALS = [
   {
-    name: "Marie Dubois",
-    role: "CEO",
-    company: "TechFlow SaaS",
+    name: "quenummaryange@gmail.com",
+    role: "utilisateur",
+    company: "CashIn.",
     content:
-      "L'équipe Semicolon a dépassé toutes nos attentes. Notre plateforme est maintenant utilisée par plus de 10 000 utilisateurs actifs.",
+      "Simple, efficace, facile à prendre en main",
   },
   {
-    name: "Thomas Martin",
-    role: "Fondateur",
-    company: "EcoStart",
+    name: "jeanaristote79@gmail.com",
+    role: "utilisateur",
+    company: "CashIn",
     content:
-      "Grâce à leur expertise technique et leur compréhension de nos enjeux, nous avons lancé notre marketplace en temps record.",
-  },
-  {
-    name: "Sophie Chen",
-    role: "CTO",
-    company: "FinanceAI",
-    content:
-      "Une équipe qui maîtrise les technologies modernes sans jamais sacrifier le produit. Le résultat est exceptionnel.",
-  },
-  {
-    name: "Alexandre Rousseau",
-    role: "Directeur Produit",
-    company: "HealthTech",
-    content:
-      "Ils ont su traduire une vision complexe en une interface intuitive. Nos utilisateurs adorent la nouvelle plateforme.",
+      "Très fluide. Elle a été conçue de manière à faciliter à son utilisateur la compréhension du budget et de combien il lui reste.",
   },
 ] as const;
 
