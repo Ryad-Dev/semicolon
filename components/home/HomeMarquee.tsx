@@ -1,15 +1,16 @@
 "use client";
 
 const ITEMS = [
-  "Next.js",
-  "Direction artistique",
   "SaaS",
-  "Motion",
   "Startups",
+  "Landing pages",
+  "E-commerce",
+  "Applications mobiles",
+  "Sites vitrines",
+  "Web apps",
   "Design systems",
   "Performance",
   "Lancement",
-  "Landing pages",
 ];
 
 export default function HomeMarquee() {

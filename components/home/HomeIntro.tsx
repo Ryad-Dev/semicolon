@@ -10,7 +10,7 @@ gsap.registerPlugin(ScrollTrigger);
 
 const STATS = [
  
-  { value: "7j", label: "cycle moyen" },
+  { value: "7j", label: "cycle minimal" },
   { value: "4", label: "étapes claires" },
 ];
 
